@@ -14,11 +14,15 @@ authors = [{ name = "Magiszonek" }]
 dependencies = [
     # By its address: the anime-cli on PyPI is a different project.
     "anime-cli @ git+https://github.com/Magiszonekk/anime-cli",
+    "httpx>=0.27",
 ]
 
 [project.scripts]
 # pipx offers only the commands of the package that it installs, not those of its dependencies.
 anime = "anime_cli.cli:main"
+
+[project.entry-points."anime_cli.providers"]
+miruro = "anime_cli_miruro.miruro:Miruro"
 
 [dependency-groups]
 dev = [
