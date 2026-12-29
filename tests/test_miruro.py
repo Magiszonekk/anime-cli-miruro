@@ -467,7 +467,7 @@ def test_title_the_site_no_longer_has(site, answer):
 def test_redirect_to_an_unknown_page_is_an_error(site):
     site.failures["miruro.cx"] = httpx.Response(200, json={"type": "redirect", "location": "/new"})
 
-    with pytest.raises(ProviderChanged):
+    with pytest.raises(ProviderChanged, match=r"changed and anime-cli-miruro needs an update\.$"):
         site.client().episodes(ANIME)
 
 

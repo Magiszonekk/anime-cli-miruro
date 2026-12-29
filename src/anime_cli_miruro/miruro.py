@@ -130,7 +130,7 @@ _ISO_CODES = frozenset(_LANGUAGE_NAMES.values())
 def _changed(detail: str) -> ProviderChanged:
     return ProviderChanged(
         f"miruro.cx answered in an unexpected way ({detail}). "
-        "The site has probably changed and anime-cli needs an update."
+        "The site has probably changed and anime-cli-miruro needs an update."
     )
 
 
