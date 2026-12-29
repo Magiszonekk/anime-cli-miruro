@@ -11,6 +11,10 @@ commands are in [its README](https://github.com/Magiszonekk/anime-cli#usage).
 One command installs both. If you already have anime-cli,
 [uninstall that one first](#if-you-already-have-anime-cli).
 
+What the program keeps and sends is said in the
+[privacy policy of anime-cli](https://github.com/Magiszonekk/anime-cli/blob/main/PRIVACY.md). By installing
+it you agree to that.
+
 On Arch Linux:
 
 ```sh
